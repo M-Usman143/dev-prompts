@@ -1,0 +1,25 @@
+# Git Setup and Upload Commands
+# Run these commands in order after Git is installed
+
+# Navigate to your project directory
+cd c:\Users\muhus\Downloads\devprompt
+
+# Initialize git repository
+git init
+
+# Add your GitHub repository as remote
+git remote add origin https://github.com/M-Usman143/dev-prompts.git
+
+# Add all files to staging
+git add .
+
+# Create initial commit
+git commit -m "Initial commit: DevPrompt full-stack application with React frontend and Express backend"
+
+# Create main branch and push to GitHub
+git branch -M main
+git push -u origin main
+
+# Note: When prompted for credentials, use:
+# Username: M-Usman143
+# Password: Usman1623..
